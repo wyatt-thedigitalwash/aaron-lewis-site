@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { Play } from "lucide-react";
 import {
   ALBUM_TITLE,
@@ -10,6 +9,7 @@ import {
   availabilityCopy,
 } from "@/lib/campaign";
 import { breadcrumbSchema, BASE } from "@/lib/schema";
+import TourDates from "@/components/site/TourDates";
 import { EmailSignup } from "@/components/site/EmailSignup";
 import { FadeIn } from "@/components/site/FadeIn";
 import { HeroSlider } from "@/components/site/HeroSlider";
@@ -159,26 +159,10 @@ function TourPreview() {
         />
 
         <div role="region" aria-label="Tour Dates">
-          <div
-            className="bit-widget-initializer"
-            data-artist-name="Aaron Lewis"
-            data-app-id="umg_BMLG_AaronLewis"
-            data-display-local-dates="false"
-            data-display-past-dates="false"
-            data-auto-style="false"
-            data-text-color="#BCB2A5"
-            data-link-color="#B63D35"
-            data-background-color="#0E0E0E"
-            data-display-limit="10"
-            data-display-lineup="false"
-            data-display-play-my-city="true"
-            data-separator-color="#2A2622"
-          />
+
+          <TourDates limit={10} playMyCity />
+
         </div>
-        <Script
-          src="https://widget.bandsintown.com/main.min.js"
-          strategy="afterInteractive"
-        />
 
         <div className="mt-10 flex justify-center">
           <Link

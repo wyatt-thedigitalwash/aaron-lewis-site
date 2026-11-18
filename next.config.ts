@@ -8,6 +8,12 @@ const nextConfig: NextConfig = {
         hostname: "i.ytimg.com",
         pathname: "/vi/**",
       },
+      {
+        // Shopify product images for the no-consent product cards, served via
+        // the Next image optimizer so the browser never contacts Shopify.
+        protocol: "https",
+        hostname: "cdn.shopify.com",
+      },
     ],
   },
   async redirects() {

@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useId, useRef } from "react";
+import { useConsent } from "@/components/consent/useConsent";
+import ShopStaticGrid from "@/components/site/ShopStaticGrid";
 
 const SHOPIFY_DOMAIN = "big-machine-label-group-store.myshopify.com";
 const STOREFRONT_TOKEN = "391f5f5b244f5e6b3cbe22bf2431a8d5";
@@ -205,11 +207,7 @@ function buildOptions() {
   };
 }
 
-export function ShopifyCollection({
-  collectionId = "336570089661",
-}: {
-  collectionId?: string;
-} = {}) {
+function ShopifyBuyCollection({ collectionId }: { collectionId: string }) {
   const initialized = useRef(false);
   const containerId = `shopify-collection-${collectionId}`;
 
@@ -286,4 +284,21 @@ export function ShopifyCollection({
   }, [collectionId, containerId]);
 
   return <div id={containerId} />;
+}
+
+/**
+ * The Shopify Buy Button sets Shopify analytics cookies (_shopify_y, _y, _s,
+ * _shopify_s) and contacts Shopify from the visitor's browser, so it only loads
+ * once the visitor allows Analytics cookies. Until then the same products show
+ * as static cards (ShopStaticGrid).
+ */
+export function ShopifyCollection({
+  collectionId = "336570089661",
+}: {
+  collectionId?: string;
+} = {}) {
+  const consent = useConsent();
+  if (consent === undefined) return <div />;
+  if (consent?.analytics) return <ShopifyBuyCollection collectionId={collectionId} />;
+  return <ShopStaticGrid collectionId={collectionId} />;
 }
