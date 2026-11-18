@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
-import { Tracking } from "@/components/site/Tracking";
 import { SplashGate } from "@/components/site/SplashGate";
 import CookieConsent from "@/components/consent/CookieConsent";
 import TermsGate from "@/components/consent/TermsGate";
+import RouteTracker from "@/components/consent/RouteTracker";
 import AnchorScroll from "@/components/shared/AnchorScroll";
 import { musicGroupSchema } from "@/lib/schema";
 import "./globals.css";
@@ -65,23 +65,10 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(musicGroupSchema) }}
         />
-        <Tracking />
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-P5H8FXB"
-            height="0"
-            width="0"
-            style={{ display: "none", visibility: "hidden" }}
-          />
-          {/* Meta Pixel noscript fallback */}
-          <img
-            height="1"
-            width="1"
-            style={{ display: "none" }}
-            src="https://www.facebook.com/tr?id=1858545644702596&ev=PageView&noscript=1"
-            alt=""
-          />
-        </noscript>
+        {/* Analytics and advertising tags (GTM, GA4, Google Ads, Meta, TikTok,
+            Audigent) are NOT loaded here. They are injected only after the
+            visitor consents -- see components/consent/injectScripts.ts. */}
+        <RouteTracker />
         <a href="#main-content" className="skip-nav">
           Skip to main content
         </a>
