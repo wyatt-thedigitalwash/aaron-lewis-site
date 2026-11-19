@@ -18,6 +18,10 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Retired standalone privacy page (May 26, 2026 policy) → current policy
+      { source: '/privacy', destination: '/legal/privacy', permanent: true },
+      { source: '/privacy/', destination: '/legal/privacy', permanent: true },
+
       // Old WordPress pages → new Next.js pages
       { source: '/video', destination: '/videos', permanent: true },
       { source: '/video/', destination: '/videos', permanent: true },

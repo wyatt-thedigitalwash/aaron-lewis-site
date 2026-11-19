@@ -301,7 +301,7 @@ export function EmailSignup({
           text messages. We will text you once to confirm your number, reply to opt in. Consent
           is not a condition of purchase. Message and data rates may apply. See the Big Machine
           Records{" "}
-          <Link href="/privacy" className="text-ink-muted underline hover:text-ink">
+          <Link href="/legal/privacy" className="text-ink-muted underline hover:text-ink">
             Privacy Policy
           </Link>
           , and Laylo&apos;s{" "}
