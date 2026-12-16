@@ -44,19 +44,19 @@ export const metadata: Metadata = {
 
 const PREVIEW_VIDEOS = [
   {
+    title: "Aaron Lewis - Too High For This (Lyric Video)",
+    id: "mbnbdJF-Oc4",
+    url: "https://www.youtube.com/watch?v=mbnbdJF-Oc4",
+  },
+  {
+    title: "Aaron Lewis - Give My Country Back (Lyric Video)",
+    id: "qEAHfshm36E",
+    url: "https://www.youtube.com/watch?v=qEAHfshm36E",
+  },
+  {
     title: "Aaron Lewis - Let's Go Fishing (Acoustic)",
     id: "VEpAWX1Q_Nc",
     url: "https://www.youtube.com/watch?v=VEpAWX1Q_Nc",
-  },
-  {
-    title: "Aaron Lewis - Over Me (Lyric Video)",
-    id: "p8G06wUl8bE",
-    url: "https://www.youtube.com/watch?v=p8G06wUl8bE",
-  },
-  {
-    title: "Aaron Lewis - Little More Mine (Lyric Video)",
-    id: "b099xpDmThQ",
-    url: "https://www.youtube.com/watch?v=b099xpDmThQ",
   },
 ];
 

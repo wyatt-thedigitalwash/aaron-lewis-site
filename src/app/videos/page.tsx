@@ -33,6 +33,8 @@ export const metadata: Metadata = {
 };
 
 const VIDEOS = [
+  { title: "Too High For This (Lyric Video)", videoId: "mbnbdJF-Oc4" },
+  { title: "Give My Country Back (Lyric Video)", videoId: "qEAHfshm36E" },
   { title: "Let's Go Fishing (Acoustic)", videoId: "VEpAWX1Q_Nc" },
   { title: "Over Me (Lyric Video)", videoId: "p8G06wUl8bE" },
   { title: "Little More Mine (Lyric Video)", videoId: "b099xpDmThQ" },
