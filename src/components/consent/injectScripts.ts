@@ -19,7 +19,8 @@ const TAGS: LabelTagConfig = {
   gtm: "GTM-P5H8FXB",
   ga4: ["G-1H4SDH1258", "G-FVWZ0RM4DH"],
   googleAds: ["AW-17574370157", "AW-659932453"],
-  metaPixels: ["1610676822579054", "327646454344180", "223455138793586", "1858545644702596"],
+  // Last ID is Aaron Lewis's own pixel (added 2026-12-19).
+  metaPixels: ["1610676822579054", "327646454344180", "223455138793586", "1858545644702596", "1199855252603741"],
   tiktokPixel: "D26CTKBC77U110BN94C0",
   audigentPartnerId: 139,
 };
